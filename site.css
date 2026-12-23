@@ -1,0 +1,18 @@
+/* Colours and small additions of this site. fancyui/ holds the rest. */
+:root {
+	--ft-accent: #f2a9b8;
+	--ring: #8f1838;
+}
+main a {
+	color: #8f1838;
+}
+/* The side figure is a plot: show it whole instead of cropping it like a photo. */
+aside img {
+	object-fit: contain;
+	outline: none;
+}
+.figure-note {
+	margin-top: 1rem;
+	font-size: 0.875rem;
+	color: #5d6667;
+}

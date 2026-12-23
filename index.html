@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mainak Kar, numerical analysis of fluid flow models</title>
+  <meta name="description" content="Mainak Kar, post-doctoral researcher at Institut de Mathématiques de Marseille (I2M), Aix-Marseille University. Energy stable and asymptotic preserving schemes for compressible flows.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="canonical" href="https://flowfish22.github.io/">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://flowfish22.github.io/">
+  <meta property="og:title" content="Mainak Kar, numerical analysis of fluid flow models">
+  <meta property="og:description" content="Post-doctoral researcher at Institut de Mathématiques de Marseille (I2M). Energy stable and asymptotic preserving schemes for compressible flows.">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://flowfish22.github.io/", "inLanguage": "en", "mainEntity": {"@type": "Person", "name": "Mainak Kar", "givenName": "Mainak", "familyName": "Kar", "url": "https://flowfish22.github.io/", "jobTitle": "Post-doctoral researcher", "affiliation": {"@type": "Organization", "name": "Institut de Mathématiques de Marseille", "url": "https://www.i2m.univ-amu.fr/"}, "knowsAbout": ["Numerical analysis", "Partial differential equations", "Finite volume methods", "Compressible fluid dynamics"], "sameAs": ["https://github.com/FlowFish22"]}}</script>
+  <link rel="stylesheet" href="fancyui/fancyui.css">
+  <link rel="stylesheet" href="site.css">
+  <script src="fancyui/fancyui.js" defer></script>
+</head>
+<body>
+
+<aside>
+  <img src="files/dam-break.svg" alt="Density profiles of a dam break at twelve successive times: a rarefaction wave spreads to the left, a shock moves to the right" width="460" height="460">
+  <h1>Mainak Kar</h1>
+  <p>Numerical schemes for fluid flow models.<br>I2M, Aix-Marseille University</p>
+  <!-- The menu fills itself with the <h2> titles of the page. -->
+  <div id="menu"></div>
+</aside>
+
+<main>
+
+  <section id="about">
+    <h2>About</h2>
+    <p>I am a post-doctoral researcher at the <a href="https://www.i2m.univ-amu.fr/">Institut de Mathématiques de Marseille</a> (I2M),
+      Aix-Marseille University, working with Charlotte Perrin and Khaled Saleh on convergent schemes for the
+      compressible Navier-Stokes equations with density dependent, possibly degenerate, viscosities.</p>
+    <p>My research is on the theory and computation of partial differential equations coming from viscous and
+      inviscid fluid flow models. I design energy stable, structure preserving and asymptotic preserving
+      numerical schemes for these models, prove their convergence, and implement them.</p>
+    <p>Before that I did my PhD with K. R. Arun at the School of Mathematics of
+      <a href="https://www.iisertvm.ac.in/">IISER Thiruvananthapuram</a>, India:
+      <em>Energy Stable and Asymptotic Preserving Schemes for the Singular Limits of Some Hyperbolic Systems</em> (2025).</p>
+  </section>
+
+  <section id="research">
+    <h2>Research</h2>
+
+    <article>
+      <h3>Asymptotic preserving schemes for inviscid models</h3>
+      <p>Energy stable schemes for the Euler system scaled by the Mach or Froude number, and for the
+        Euler-Poisson system scaled by the Debye length. A semi-implicit time stepping with velocity
+        stabilisation keeps them stable across hydrodynamic regimes. The asymptotic limits are proved with
+        uniform estimates on the relative energy: incompressible limit for the Euler system, anelastic limit
+        for the Euler system with gravity, quasineutral limit for the Euler-Poisson system.</p>
+    </article>
+
+    <article>
+      <h3>Structure preserving schemes</h3>
+      <p>A provably well-balanced scheme, one that preserves steady states, for the Euler system with a
+        gravitational source term.</p>
+    </article>
+
+    <article>
+      <h3>Convergent schemes</h3>
+      <p>An implicit staggered finite volume scheme for the compressible Navier-Stokes equations with
+        density dependent viscosity. The scheme is entropy stable, and its convergence is proved.</p>
+    </article>
+
+    <article>
+      <h3>Numerical implementation</h3>
+      <p>Implicit staggered finite volume solvers in C and Python, based on projection methods, for viscous
+        and inviscid, compressible and incompressible flows.</p>
+    </article>
+  </section>
+
+  <section id="publications">
+    <h2>Publications</h2>
+
+    <article>
+      <p class="date">2025</p>
+      <h3>An energy stable well-balanced scheme for the barotropic Euler system with gravity under the anelastic scaling</h3>
+      <p>K. R. Arun and Mainak Kar. Numerical Methods for Partial Differential Equations, 41(1), e23168.</p>
+      <a href="https://doi.org/10.1002/num.23168">Journal</a>
+    </article>
+
+    <article>
+      <p class="date">2024</p>
+      <h3>An asymptotic preserving and energy stable scheme for the Euler-Poisson system in the quasineutral limit</h3>
+      <p>K. R. Arun, R. Ghorai and Mainak Kar. Applied Numerical Mathematics, 198, 375–400.</p>
+      <a href="https://doi.org/10.1016/j.apnum.2024.01.018">Journal</a>
+    </article>
+
+    <article>
+      <p class="date">2023</p>
+      <h3>An asymptotic preserving and energy stable scheme for the barotropic Euler system in the incompressible limit</h3>
+      <p>K. R. Arun, R. Ghorai and Mainak Kar. Journal of Scientific Computing, 97(3), 73.</p>
+      <a href="https://doi.org/10.1007/s10915-023-02389-x">Journal</a>
+    </article>
+  </section>
+
+  <section id="talks">
+    <h2>Talks</h2>
+
+    <article>
+      <p class="date">June 2026</p>
+      <h3>Entropy preserving schemes for the compressible Navier-Stokes equations with density dependent viscosities</h3>
+      <p>ProHyp 2026, University of Strasbourg</p>
+    </article>
+
+    <article>
+      <p class="date">May 2026</p>
+      <h3>Entropy preserving schemes for the compressible Navier-Stokes equations with density dependent viscosities</h3>
+      <p>Journées d'Analyse Appliquée Nice-Toulon-Marseille, Porquerolles</p>
+    </article>
+
+    <article>
+      <p class="date">January 2026</p>
+      <h3>An asymptotic preserving scheme for the single species Euler-Poisson system in the quasineutral limit</h3>
+      <p>Poster. 38<sup>e</sup> séminaire de mécanique des fluides numérique, Institut Henri Poincaré, Paris</p>
+    </article>
+
+    <article>
+      <p class="date">October 2025</p>
+      <h3>Energy stable and asymptotic preserving schemes for some hyperbolic systems in their singular limits</h3>
+      <p>Poster. End of CRISIS, CIRM, Marseille</p>
+    </article>
+
+    <article>
+      <p class="date">July 2024</p>
+      <h3>An energy stable and well-balanced scheme for the barotropic Euler system with gravity under the anelastic scaling</h3>
+      <p>HYP2024, Shanghai Jiao Tong University</p>
+    </article>
+
+    <article>
+      <p class="date">2024</p>
+      <h3>An energy stable and asymptotic preserving scheme for the barotropic Euler system</h3>
+      <p>Frontier Symposium in Mathematics, IISER Thiruvananthapuram</p>
+    </article>
+  </section>
+
+  <section id="code">
+    <h2>Code</h2>
+
+    <article>
+      <h3>FV-FE_NS</h3>
+      <p>Finite volume and finite element schemes for the Navier-Stokes equations. Python.</p>
+      <a href="https://github.com/FlowFish22/FV-FE_NS">Repository</a>
+    </article>
+
+    <article>
+      <h3>Staggered_1D</h3>
+      <p>A staggered finite volume scheme in one dimension. Python.</p>
+      <a href="https://github.com/FlowFish22/Staggered_1D">Repository</a>
+    </article>
+  </section>
+
+  <section id="teaching">
+    <h2>Teaching</h2>
+    <p>Teaching assistant at IISER Thiruvananthapuram.</p>
+
+    <article>
+      <p class="date">Graduate</p>
+      <h3>Partial Differential Equations I: Theory of PDEs</h3>
+    </article>
+
+    <article>
+      <p class="date">Graduate</p>
+      <h3>Scientific Computing</h3>
+    </article>
+
+    <article>
+      <p class="date">Undergraduate</p>
+      <h3>Calculus I: Real Analysis</h3>
+    </article>
+
+    <article>
+      <p class="date">Undergraduate</p>
+      <h3>Calculus II: Multivariable Calculus</h3>
+    </article>
+
+    <article>
+      <p class="date">Undergraduate</p>
+      <h3>Mathematical Tools II: Ordinary Differential Equations</h3>
+    </article>
+
+    <article>
+      <p class="date">Undergraduate</p>
+      <h3>Programming in C and MATLAB</h3>
+    </article>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <!-- data-name and data-domain feed the "Copy email" button. -->
+    <p data-name="mainak.kar" data-domain="univ-amu.fr">FirstName(dot)LastName(at)univ-amu(dot)fr</p>
+    <p>Institut de Mathématiques de Marseille, Aix-Marseille University, Marseille, France</p>
+    <p><a href="https://github.com/FlowFish22">FlowFish22 on GitHub</a></p>
+  </section>
+
+  <footer>
+    <p>© 2026 Mainak Kar</p>
+    <p>Powered by <a href="https://fancy-ui.rama.app">FancyUI</a></p>
+  </footer>
+
+  <p class="figure-note">Side figure: density of a dam break for the barotropic Euler system with
+    $p(\rho) = \rho^2/2$, at twelve successive times, the latest in pink. Explicit staggered finite volume
+    scheme, 400 cells.</p>
+
+</main>
+
+</body>
+</html>
