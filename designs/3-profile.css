@@ -1,0 +1,35 @@
+/* The wave crosses the whole page; everything under it is quiet. */
+@font-face { font-family: "Hanken Grotesk"; src: url("../fonts/hanken-grotesk-latin-wght-normal.woff2") format("woff2"); font-weight: 100 900; }
+:root { --petrol: #0a5a63; --soft: #56676a; }
+body { background: #fff; color: #142225; font: 400 1.0625rem/1.6 "Hanken Grotesk", system-ui, sans-serif; }
+.intro, main, footer, .figure-note { max-width: 76rem; margin-inline: auto; padding-inline: clamp(1.5rem, 4vw, 3rem); }
+.intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 27rem); gap: 1.5rem 3rem; align-items: end; padding-top: clamp(2.5rem, 7vh, 5rem); }
+h1 { font-size: clamp(3.25rem, 8.5vw, 7rem); line-height: 0.92; letter-spacing: -0.045em; font-weight: 500; }
+.intro p { font-size: 1.1875rem; line-height: 1.45; }
+.intro nav { display: flex; flex-wrap: wrap; gap: 0.375rem 1.125rem; margin-top: 0.875rem; }
+a { color: var(--petrol); text-decoration-thickness: 1px; text-underline-offset: 4px; }
+a:hover { text-decoration-thickness: 2px; }
+header svg { display: block; width: 100%; height: clamp(14rem, 46vh, 28rem); margin-top: 1.5rem; }
+header path { fill: none; stroke: var(--petrol); stroke-opacity: 0.32; stroke-width: 1.25; vector-effect: non-scaling-stroke; }
+header path.last { stroke-opacity: 1; stroke-width: 3; }
+section { display: grid; grid-template-columns: 15rem minmax(0, 43rem); column-gap: 3rem; margin-top: 5rem; }
+section > * { grid-column: 2; }
+h2 { grid-column: 1; grid-row: 1; font-size: 1.5rem; line-height: 1.15; letter-spacing: -0.02em; font-weight: 600; }
+h3 { font-size: 1.125rem; line-height: 1.4; font-weight: 600; }
+section > p + p { margin-top: 0.75rem; }
+article + article, section > p + article { margin-top: 1.625rem; }
+article p { color: var(--soft); }
+article { display: flex; flex-direction: column; align-items: flex-start; }
+.date { order: 1; }
+article > a { order: 2; }
+button { margin-left: 0.5rem; padding: 0.125rem 0.625rem; border: 1px solid #b4c6c8; border-radius: 0.25rem; background: none; color: var(--petrol); }
+button:hover { border-color: var(--petrol); }
+footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.5rem 2rem; margin-top: 6rem; color: var(--soft); }
+.figure-note { padding-bottom: 5rem; margin-top: 1rem; font-size: 0.9375rem; color: var(--soft); }
+@media (max-width: 52rem) {
+	.intro, section { grid-template-columns: minmax(0, 1fr); }
+	section { margin-top: 3.5rem; }
+	section > * { grid-column: 1; grid-row: auto; }
+	h2 { margin-bottom: 0.875rem; }
+	header svg { height: 13rem; }
+}

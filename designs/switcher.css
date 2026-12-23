@@ -1,0 +1,7 @@
+/* Only for the proposals: goes from one design to the next. */
+.switcher { position: fixed; right: 1rem; bottom: 1rem; z-index: 10; display: flex; align-items: center; gap: 0.125rem; padding: 0.25rem 0.375rem 0.25rem 0.875rem; border-radius: 0.5rem; background: #fff; color: #222; font: 500 0.875rem/1 system-ui, sans-serif; box-shadow: 0 0 0 1px rgb(0 0 0 / 0.15), 0 4px 16px rgb(0 0 0 / 0.12); }
+.switcher span { margin-right: 0.375rem; }
+.switcher a { display: grid; place-items: center; width: 2rem; height: 2rem; border-radius: 0.25rem; color: inherit; text-decoration: none; }
+.switcher a:hover { background: #ececec; }
+.switcher a[aria-current] { background: #222; color: #fff; }
+@media print { .switcher { display: none; } }
